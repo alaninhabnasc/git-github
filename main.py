@@ -1,3 +1,5 @@
+import json
+
 
 class Usuario:
     def __init__(self, id, nome, email, senha, ativo=True):
